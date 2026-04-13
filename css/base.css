@@ -1,0 +1,51 @@
+:root {
+    --bg-color: #121212;
+    --panel-bg: #1E1E1E;
+    --text-main: #E0E0E0;
+    --accent-yellow: #FFC107;
+    --accent-blue: #2196F3;
+    --border-radius: 8px;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-main);
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: 'Roboto Mono', monospace;
+    margin-bottom: 15px;
+    font-weight: normal;
+}
+
+a {
+    text-decoration: none;
+    color: var(--accent-blue);
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--accent-yellow);
+}
+
+/* Для ЛР4: Світла тема */
+body.light-theme {
+    --bg-color: #f4f4f9;
+    --panel-bg: #ffffff;
+    --text-main: #333333;
+    --accent-yellow: #f57f17;
+    --accent-blue: #1976D2;
+}
+
+/* Для ЛР4: Валідація форм */
+.error-msg { color: #F44336; font-size: 0.9em; display: none; margin-bottom: 10px; }
+.input-error { border-color: #F44336 !important; }
+.success-msg { color: #4CAF50; font-weight: bold; display: none; padding: 10px 0; }
